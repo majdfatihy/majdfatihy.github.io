@@ -34,6 +34,7 @@
      "url": "https://dev.majdfatihy.com/shareit-safebox-tool/",
      "description": "تخزين وإدارة الملفات والبيانات بواجهة سلسة ومتجاوبة تعمل على الهاتف والكمبيوتر.",
      "tags": ["ملفات", "إدارة", "ShareIt"], "cta": "استعرض الأداة"},
+    {"title":"محرر القنوات الفضائية","icon":"📡","category":"tools","url":"https://dev.majdfatihy.com/satellite-channel-editor/","description":"تحرير ملف قنوات الاستقبال (.bin) داخل المتصفح: تعديل الأسماء وفرزها عربي وإنجليزي وترتيبها، مع أدوات جماعية ونسخة احتياطية قبل الرفع.","tags":["قنوات","bin","ترتيب"],"cta":"فتح الأداة"},
     {"title": "دليل Bybit والبطاقة الافتراضية", "icon": "🟡", "category": "guides",
      "url": "https://dev.majdfatihy.com/bybit-referral-code-majd/ar/",
      "description": "دليل كود إحالة بايبت MAJD وهدايا المستخدم الجديد والبطاقة الافتراضية والشحن المحلي عبر P2P.",
